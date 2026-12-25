@@ -34,7 +34,7 @@ select,input,button{font:inherit;background:#ffffff;color:#1f2937;border:1px sol
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <script>
 // [nombre, viento máx m/s, temp mín, temp máx, temp verificada]
-const D=[["DJI Mini 4K",10.7,0,40,0,"246 g",31],["DJI Mini 3",10.7,-10,40,1,"248 g",38],["DJI Mini 4 Pro",10.7,-10,40,1,"menos de 249 g",34],["DJI Mini 5 Pro",12,-10,40,1,"249,9 g (±4 g)",36],["DJI Flip",10.7,-10,40,1,"menos de 249 g",31],["DJI Avata 2",10.7,-10,40,1,"377 g",23],["DJI Avata 360",10.7,-10,40,1,"455 g",23],["DJI Air 3S",12,-10,40,1,"724 g",45],["DJI Mavic 4 Pro",12,-10,40,1,"1063 g",51],["Otro",0,0,40,0]];
+const D=[["DJI Mini 4K",10.7,0,40,0,"246 g",31],["DJI Mini 3",10.7,-10,40,1,"248 g",38],["DJI Mini 4 Pro",10.7,-10,40,1,"menos de 249 g",34],["DJI Mini 5 Pro",12,-10,40,1,"249,9 g (±4 g)",36],["DJI Flip",10.7,-10,40,1,"menos de 249 g",31],["DJI Neo 2",10.7,-10,40,1,"151 g (160 g con transmisor)",19],["DJI Avata 2",10.7,-10,40,1,"377 g",23],["DJI Avata 360",10.7,-10,40,1,"455 g",23],["DJI Air 3S",12,-10,40,1,"724 g",45],["DJI Mavic 4 Pro",12,-10,40,1,"1063 g",51],["Otro",0,0,40,0]];
 const A=[["Ezeiza",-34.822,-58.536],["Aeroparque",-34.559,-58.416],["Morón",-34.676,-58.643],["El Palomar",-34.610,-58.613],["San Fernando",-34.453,-58.590],["La Plata",-34.972,-57.895]];
 const $=i=>document.getElementById(i);let W=null,kp=null,loc=null,seq=0;
 D.forEach((d,i)=>$("dron").add(new Option(d[0],i)));
